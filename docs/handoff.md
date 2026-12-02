@@ -20,6 +20,9 @@
 6. 다음 버전은 `node sync.mjs release x.y.z`(사용자 확인 뒤).
 7. **폴더 이름 바뀜 확인(묻고 나서)**: 저장소 밖 `works/project/_publish/publish.ps1`, `tools/server-zip.mjs`, README 의 로컬 예시 경로 `../../../../ybm-ds/dist/` 는 아직 예전 이름. Mac 도 11-19 에 works/yds 로 바꿨다(launch.json 의 ds-preview 경로, uipatterns/scripts/sync-ybm-ds.js 가 yds 를 먼저 찾게).
 
+8. **보류(12-02 사용자 "보류")**: 옅은 회색 토큰 한 단계 올리기(yteam 제안). 라이트 bg/transparent-pressed, bg/neutral-weak-alpha 를 static-black-alpha-200 → 300, bg/neutral-weak-alpha-pressed 300 → 400, stroke/neutral-muted 300 → 400. 다크 모드도 올릴지, muted 가 weak 와 거의 같아지는 두 선 규칙 정리는 다시 하자고 할 때 정한다. 원본은 tokens/figma-variables.json(Figma 변수 스냅샷). 전후 캡처를 보여 줬고 되돌려 둠.
+9. **커밋 전**: Get Started "토큰 아끼는 팁" 첫 줄을 "yds-full.txt 대신 yds.txt 를 저장해서 사용하세요." 로(site/build.mjs, 12-02 이전 사용자 "저장해서 사용해, 토큰을 아끼는 용도"). 캡처 중 사용자가 멈춤, 배포 여부 확인 전.
+
 ## 주의
 
 - **공개 주소에 /site/ 를 쓰지 않는다**: 사이트 주소는 build.mjs `SITE_URL`(= /yds/), Figma 문서 링크는 tokens/links.mjs. 서버 묶음은 /yds/site/ 가 남으면 멈춘다.
