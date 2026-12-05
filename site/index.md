@@ -35,10 +35,10 @@ YDS 라이브러리를 켜고 컴포넌트를 골라 화면을 만드세요.
 ```
 
 ```bash
-# 프로젝트 맨 위 폴더에서 (코딩 도구가 YDS 규칙을 읽는다)
-curl -O https://design.ybmnet.co.kr/yds/ai/AGENTS.md
-curl -O https://design.ybmnet.co.kr/yds/ai/CLAUDE.md
-curl --create-dirs -o .cursor/rules/yds.mdc https://design.ybmnet.co.kr/yds/ai/yds.mdc
+# 프로젝트 맨 위 폴더에서 (이미 있는 파일은 지우지 않고 끝에 붙인다)
+(echo; curl -s https://design.ybmnet.co.kr/yds/ai/AGENTS.md) >> AGENTS.md
+(echo; curl -s https://design.ybmnet.co.kr/yds/ai/CLAUDE.md) >> CLAUDE.md
+curl -s --create-dirs -o .cursor/rules/yds.mdc https://design.ybmnet.co.kr/yds/ai/yds.mdc
 ```
 
 ## 파일

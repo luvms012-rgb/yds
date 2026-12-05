@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://design.ybmnet.co.kr/yds/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../dist/ybm-ds.css?v=3df8a91c">
-<link rel="stylesheet" href="assets/site.css?v=7f8cd373">
+<link rel="stylesheet" href="assets/site.css?v=d862597c">
 <script src="../dist/ybm-ds.js?v=3df8a91c" defer></script>
-<script src="assets/site.js?v=7f8cd373" defer></script>
+<script src="assets/site.js?v=d862597c" defer></script>
 </head>
 <body class="site">
 <a class="site-skip" href="#main">본문 바로가기</a>
@@ -97,10 +97,10 @@ https://design.ybmnet.co.kr/yds/yds.txt</span><span class="site-pbox__caret" ari
 &lt;<span class="hl-t">link</span> <span class="hl-f">rel</span>=<span class="hl-s">&quot;stylesheet&quot;</span> <span class="hl-f">href</span>=<span class="hl-s">&quot;https://design.ybmnet.co.kr/yds/dist/brands/my-brand.css&quot;</span>&gt;</code></pre>
 </figure></div><div class="site-codetabs__panel" hidden><figure class="ds-codeblock" data-lang="bash">
   <figcaption class="ds-codeblock__header"><div class="ds-segmented site-seg" role="group" aria-label="보기 방식"><button type="button" class="ds-segmented__item" aria-pressed="false" data-site-tab="0">최신</button><button type="button" class="ds-segmented__item" aria-pressed="true" data-site-tab="1">규칙 파일</button></div><button type="button" class="ds-codeblock__copy" data-ds-copy aria-label="코드 복사"><i class="ds-icon ds-icon--copy ds-icon--sm" aria-hidden="true"></i></button></figcaption>
-  <pre class="ds-codeblock__code"><code><span class="hl-m"># 프로젝트 맨 위 폴더에서 (코딩 도구가 YDS 규칙을 읽는다)</span>
-<span class="hl-f">curl</span> -O https://design.ybmnet.co.kr/yds/ai/AGENTS.md
-<span class="hl-f">curl</span> -O https://design.ybmnet.co.kr/yds/ai/CLAUDE.md
-<span class="hl-f">curl</span> --create-dirs -o .cursor/rules/yds.mdc https://design.ybmnet.co.kr/yds/ai/yds.mdc</code></pre>
+  <pre class="ds-codeblock__code"><code><span class="hl-m"># 프로젝트 맨 위 폴더에서 (이미 있는 파일은 지우지 않고 끝에 붙인다)</span>
+<span class="hl-f">(echo;</span> curl -s https://design.ybmnet.co.kr/yds/ai/AGENTS.md) &gt;&gt; AGENTS.md
+<span class="hl-f">(echo;</span> curl -s https://design.ybmnet.co.kr/yds/ai/CLAUDE.md) &gt;&gt; CLAUDE.md
+<span class="hl-f">curl</span> -s --create-dirs -o .cursor/rules/yds.mdc https://design.ybmnet.co.kr/yds/ai/yds.mdc</code></pre>
 </figure></div></div>
 
 <h2 id="files">파일<span class="site-anchor"><button type="button" class="ds-btn" data-variant="ghost" data-size="xsmall" data-layout="iconOnly" aria-label="이 제목 링크 복사" data-site-anchor="files"><i class="ds-icon ds-icon--link" aria-hidden="true"></i></button></span></h2>

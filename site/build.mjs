@@ -549,10 +549,10 @@ ${PROMPT_BOX}
 
 <h2 id="dev">개발 시작하기</h2>
 <p>아래 코드를 &lt;head&gt;에 넣으면 YDS가 바로 적용됩니다.</p>
-${codeTabs([['최신', codeblock(`${CSS_LINK}`)], ['규칙 파일', codeblock(`# 프로젝트 맨 위 폴더에서 (코딩 도구가 YDS 규칙을 읽는다)
-curl -O ${SITE_URL}ai/AGENTS.md
-curl -O ${SITE_URL}ai/CLAUDE.md
-curl --create-dirs -o .cursor/rules/yds.mdc ${SITE_URL}ai/yds.mdc`, 'bash')]])}
+${codeTabs([['최신', codeblock(`${CSS_LINK}`)], ['규칙 파일', codeblock(`# 프로젝트 맨 위 폴더에서 (이미 있는 파일은 지우지 않고 끝에 붙인다)
+(echo; curl -s ${SITE_URL}ai/AGENTS.md) >> AGENTS.md
+(echo; curl -s ${SITE_URL}ai/CLAUDE.md) >> CLAUDE.md
+curl -s --create-dirs -o .cursor/rules/yds.mdc ${SITE_URL}ai/yds.mdc`, 'bash')]])}
 
 <h2 id="files">파일</h2>
 ${table(['파일', '무엇인가요', '언제 쓰나요'], [
