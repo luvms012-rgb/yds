@@ -534,7 +534,7 @@ ${PROMPT_BOX}
 <dialog class="ds-dialog" id="site-tips" aria-labelledby="site-tips-title">
   <div class="ds-dialog__header"><h2 class="ds-dialog__title" id="site-tips-title">토큰 아끼는 팁</h2><button type="button" class="ds-dialog__close" data-ds-close aria-label="닫기"></button></div>
   <div class="ds-dialog__body"><ul class="site-tips">
-    <li>yds-full.txt 대신 yds.txt 주소를 넣으세요.<br><code>${SITE_URL}yds.txt</code></li>
+    <li>yds-full.txt 대신 yds.txt 를 저장해서 사용하세요.<br><code>${SITE_URL}yds.txt</code></li>
     <li>참고할 템플릿이나 컴포넌트 이름을 적어 주세요. AI가 찾느라 여러 파일을 읽지 않습니다.</li>
     <li>규칙 파일은 프로젝트에 두고 사용하세요.</li>
   </ul></div>
