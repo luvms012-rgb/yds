@@ -12,7 +12,7 @@
 
 ## 남은 일
 
-1. **서버 정리(사용자)**: 12-09 사용자가 12-07 묶음까지 서버에 올려 배포 끝. 서버에 남은 `/yds/v1.0.0`, `/yds/v1.1.0` 은 지워도 된다.
+1. **서버 올리기(사용자, 12-07 묶음)**: `(서버업로드)/yds_20261207_변경분.zip`(183파일, 지금 서버 파일과 하나씩 md5 비교, 12-07 토큰 팁까지 모두 포함) 을 서버 `/yds/` 에 덮어 푼다. 서버를 비우고 올리면 `전체/yds_20261207_전체.zip` 하나. 서버에서 지울 것 `/yds/v1.0.0`, `/yds/v1.1.0`, `/yds/templates/thumbs/index.json`(남아 있으면).
 1-1. **Figma 싱크 때(11-26 입력 선, 표 머리)**: Text Field(input, textarea), Select, Field Button, Code Input, Multi Select, Table Pagination 선택 상자의 기본 테두리를 stroke/neutral 로, 마우스 올림 변형이 있으면 stroke/neutral-solid. Table 머리 줄 바탕 bg/neutral-weak-alpha, 글자 SemiBold, 머리 아래선 stroke/neutral-weak. Avatar(11-27): 이니셜 글자 20→11, 24→12, 36→16, 40→18, 48→20, 56→24, 64→28, 80→32, 96→40, 108→48, 굵기 40 이하 Medium 48 이상 SemiBold, Avatar Group +N 도 같은 굵기(크기 20, 24→11, 36→13, 40→14, 48→16, 56→20, 64→22). 이 부품이 들어간 템플릿 화면도 따라온다(figma-quick changed 로 확인).
 3. **Figma 3441:43347(아이콘 위치 이미지)**: 사용자가 "우선 보류".
 4. **시험 접수 화면(시작 전에 멈춤)**: 어디에 둘지(YDS 템플릿 / works 아래 서비스 화면)를 먼저 묻는다. 가까운 템플릿은 시험 신청, 시험 일정, 고사장 신청, 시험 접수 완료.
